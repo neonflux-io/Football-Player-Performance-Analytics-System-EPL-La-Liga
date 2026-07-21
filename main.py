@@ -24,6 +24,8 @@ from src.config import cfg
 from src.loaders import StatsBombLoader
 from src.utils import get_logger
 
+import utils.transport
+import utils.session
 log = get_logger("main")
 
 
